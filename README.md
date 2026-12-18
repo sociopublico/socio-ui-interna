@@ -36,8 +36,7 @@ Desde la raíz de este repo:
 
 ```bash
 npm install
-npm run build
 npm run samples
 ```
 
-Abrir [http://localhost:4173/samples/](http://localhost:4173/samples/). También se puede abrir `samples/index.html` por un servidor estático en la raíz, para que resuelvan `tokens.css` y `src/styles.css`.
+Abrir [http://localhost:4173/samples/](http://localhost:4173/samples/). La página monta los componentes React del kit.
