@@ -1,0 +1,39 @@
+{
+  "name": "@sociopublico/ui-interna",
+  "version": "0.1.0",
+  "description": "Primitivas de UI interna de Sociopúblico. Los valores viven solo en tokens.css.",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "src/styles.css",
+    "tokens.css",
+    "samples"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./tokens.css": "./tokens.css"
+  },
+  "scripts": {
+    "build": "tsc",
+    "samples": "python3 -m http.server 4173"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "typescript": "^5"
+  }
+}
