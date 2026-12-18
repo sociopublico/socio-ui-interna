@@ -23,6 +23,7 @@
   },
   "scripts": {
     "build": "tsc",
+    "prepare": "tsc",
     "samples": "vite --port 4173 --strictPort"
   },
   "peerDependencies": {
