@@ -40,3 +40,14 @@ npm run samples
 ```
 
 Abrir [http://localhost:4173/samples/](http://localhost:4173/samples/). La página monta los componentes React del kit.
+
+El sitio publicado queda en [https://sociopublico.github.io/socio-ui-interna/](https://sociopublico.github.io/socio-ui-interna/). En el repo: Settings → Pages → Source: GitHub Actions. Cada push a `main` corre el workflow y vuelve a publicar las muestras.
+
+Para armar el mismo build en local:
+
+```bash
+npm run samples:build
+npm run samples:preview
+```
+
+Abrir [http://localhost:4173/socio-ui-interna/](http://localhost:4173/socio-ui-interna/).
